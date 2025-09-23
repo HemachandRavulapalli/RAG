@@ -1,9 +1,0 @@
-streamlit
-sentence-transformers
-faiss-cpu
-python-dotenv
-PyMuPDF
-numpy
-groq
-langchain-community
-ddgs
